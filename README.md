@@ -1,0 +1,1 @@
+in the code as you see there are only 3 different names so if you want it more just add the names in the same formate and change the random number generator end from *3 to how much name you have added if its 5 than write *5 .
